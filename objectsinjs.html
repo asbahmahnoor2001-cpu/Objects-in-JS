@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Objects in JS</title>
+<style>
+    body {
+
+        font-family: Arial;
+
+        background: #f4f4f4;
+
+        text-align: center;
+
+    }
+
+    .card {
+
+        background: white;
+
+        width: 300px;
+
+        padding: 20px;
+
+        margin: 50px auto;
+
+        border-radius: 10px;
+
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+    }
+
+    button {
+
+        margin-top: 10px;
+
+        padding: 10px;
+
+        width: 100%;
+
+        background: #007BFF;
+
+        color: white;
+
+        border: none;
+
+        cursor: pointer;
+
+    }
+
+    button:hover {
+
+        background: #0056b3;
+
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+   <h2 id="name">Student Name</h2>
+   <p id="course"> Course</p>
+   <p id="level"> Level</p>
+<button onclick="student.showDetails()">Show Profile</button>
+</div>
+
+    <script>
+
+//JS Object
+const student = {
+
+name:"Rida",
+course:"Web Development",
+level:"Beginner",
+
+
+//Object Method
+showDetails: function() {
+
+    document.getElementById("name").innerText = this.name;
+    document.getElementById("course").innerText = "Course: " + this.course;
+    document.getElementById("level").innerText = "Course: " + this.level;
+}
+
+};
+
+
+    </script>
+
+</body>
+
+</html>
